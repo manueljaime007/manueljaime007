@@ -20,7 +20,7 @@
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux" width="40" alt="Linux" /></a>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python" width="40" alt="Python" /></a>
       <!-- <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js" width="40" alt="JavaScript" /></a> -->
-      <!-- <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" /></a> -->
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" /></a>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js" /></a>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=next" width="40" alt="Next.js" /></a>
       <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react" width="40" alt="React Native" /></a>
