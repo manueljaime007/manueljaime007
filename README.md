@@ -27,9 +27,7 @@
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react" width="40" alt="React Native" /></a>
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=figma" width="40" alt="Figma" /></a>
     </div>
-
   </section>
-  
   <section>
     <h3>Support My Work</h3>
     <p>If you’d like to support my work, I’d really appreciate it.</p>
