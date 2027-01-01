@@ -14,7 +14,7 @@
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=laravel" width="40" alt="Laravel" /></a> 
         <!-- <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=php" width="40" alt="PHP" /></a> -->
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres" width="40" alt="PostgreSQL" /></a>
-        <!-- <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=mysql" width="40" alt="Mysql" /></a> -->
+        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=mysql" width="40" alt="Mysql" /></a>
         <!-- <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=redis" width="40" alt="Redis" /></a>-->
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" /></a>
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux" width="40" alt="Linux" /></a>
