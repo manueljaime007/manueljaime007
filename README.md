@@ -24,7 +24,7 @@
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js" /></a>
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nestjs" width="40" alt="Nestjs" /></a> 
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=next" width="40" alt="Next.js" /></a>
-        <!--<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react" width="40" alt="React Native" /></a> -->
+        <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react" width="40" alt="React Native" /></a>
         <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=figma" width="40" alt="Figma" /></a>
     </div>
   </section>
